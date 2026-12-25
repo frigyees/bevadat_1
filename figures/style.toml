@@ -1,0 +1,31 @@
+# Shared visual style for every figure in the notes.
+# Read by figures/style.typ (native diagrams) and figures/plots/style.py
+# (generated plots), so both kinds of figure use one palette and one scale.
+
+[font]
+family = "TeX Gyre Pagella"
+label = 8.5        # pt, labels and annotations
+tick = 7.5         # pt, axis tick labels
+
+[stroke]           # pt
+thin = 0.4         # grids, guides, construction lines
+axis = 0.6         # axes, outlines, graph edges
+data = 1.0         # curves, decision boundaries, emphasised edges
+
+[mark]             # pt
+point = 3.4        # diameter of a data point
+
+[color]
+ink = "#222222"    # text, axes, neutral marks
+muted = "#8c8c8c"  # secondary marks, guides
+faint = "#d9d9d9"  # grids, light fills
+blue = "#2f5d8a"   # first class / primary series
+red = "#c0573e"    # second class / contrasting series
+green = "#55804c"  # third series
+gold = "#c9962e"   # highlight: query points, centroids, the item under discussion
+blue-fill = "#dde6ef"
+red-fill = "#f4e0da"
+gold-fill = "#f5ead2"
+
+[size]             # cm
+text-width = 15.8  # must match the page layout (A4, 2.6 cm side margins)
