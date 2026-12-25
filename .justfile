@@ -1,15 +1,16 @@
 typst := "typst"
 python := "python3"
+out := "bevadat_1.pdf"
 
 # The notes. Generated plots are kept in the tree, so this needs no Python.
 default: pdf
 
 pdf:
-    {{typst}} compile --font-path fonts main.typ bevadat1.pdf
+    {{typst}} compile --font-path fonts main.typ {{out}}
 
 # Rebuild on every change.
 watch:
-    {{typst}} watch --font-path fonts main.typ bevadat1.pdf
+    {{typst}} watch --font-path fonts main.typ {{out}}
 
 # Regenerate plots in figures/generated/ (all, or only the named modules,
 # e.g. `just figures t04_roc`). Needs figures/plots/requirements.txt.
@@ -24,5 +25,5 @@ preview:
 all: figures pdf
 
 clean:
-    rm -f bevadat1.pdf figures/preview.pdf
+    rm -f {{out}} figures/preview.pdf
     rm -rf figures/plots/__pycache__
